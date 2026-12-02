@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="840" viewBox="0 0 1600 840">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17120a"/>
+      <stop offset="1" stop-color="#5b431c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="75%" cy="24%" r="65%">
+      <stop offset="0" stop-color="#f7c95e" stop-opacity=".42"/>
+      <stop offset=".55" stop-color="#f7c95e" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#f7c95e" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#f7f1df" stroke-opacity=".06"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="840" fill="url(#bg)"/>
+  <rect width="1600" height="840" fill="url(#glow)"/>
+  <rect width="1600" height="840" fill="url(#grid)"/>
+  <circle cx="1270" cy="220" r="230" fill="none" stroke="#f7c95e" stroke-opacity=".22"/>
+  <circle cx="1270" cy="220" r="164" fill="none" stroke="#f7c95e" stroke-opacity=".34"/>
+  <circle cx="1270" cy="220" r="88" fill="none" stroke="#f7f1df" stroke-opacity=".30"/>
+  <g transform="rotate(154 1270 220)" opacity=".8">
+    <rect x="1110" y="120" width="320" height="200" rx="28" fill="none" stroke="#f7c95e" stroke-width="3"/>
+    <path d="M1110 170H1430M1180 120V320M1360 120V320" stroke="#f7f1df" stroke-opacity=".18"/>
+  </g>
+  <text x="108" y="112" fill="#f7c95e" font-size="24" font-family="Consolas, monospace" letter-spacing="6">COURSEWORK ARCHIVE / 308</text>
+  <text x="108" y="262" fill="#f7f1df" font-size="76" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="700">Python Basics Review</text>
+  <text x="108" y="336" fill="#f7c95e" font-size="31" font-family="Microsoft YaHei, Noto Sans SC, sans-serif">代码实践 · Python学习笔记</text>
+  <line x1="108" y1="390" x2="760" y2="390" stroke="#f7f1df" stroke-opacity=".28"/>
+  <text x="108" y="468" fill="#f7f1df" fill-opacity=".82" font-size="25" font-family="Consolas, monospace">PythonPythonBasicsReview</text>
+  <text x="108" y="540" fill="#f7f1df" fill-opacity=".68" font-size="22" font-family="Microsoft YaHei, Noto Sans SC, sans-serif">手写代码的时间证据 · 重构后的工程复盘</text>
+  <text x="108" y="744" fill="#f7f1df" fill-opacity=".72" font-size="22" font-family="Microsoft YaHei, Noto Sans SC, sans-serif">YuZhangWang</text>
+  <text x="108" y="784" fill="#f7f1df" fill-opacity=".5" font-size="18" font-family="Consolas, monospace">https://yuzhang.wang/</text>
+</svg>
