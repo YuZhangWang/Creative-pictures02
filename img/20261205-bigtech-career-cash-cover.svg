@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="840" viewBox="0 0 1600 840">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1825"/>
+      <stop offset="0.55" stop-color="#102d3b"/>
+      <stop offset="1" stop-color="#163d43"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#4db9b1"/>
+      <stop offset="0.65" stop-color="#e9b35f"/>
+      <stop offset="1" stop-color="#e8785c"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="9" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1600" height="840" fill="url(#bg)"/>
+  <g stroke="#7fb7bc" stroke-opacity="0.08">
+    <path d="M0 160H1600M0 320H1600M0 480H1600M0 640H1600"/>
+    <path d="M160 0V840M320 0V840M480 0V840M640 0V840M800 0V840M960 0V840M1120 0V840M1280 0V840M1440 0V840"/>
+  </g>
+
+  <g font-family="'Noto Sans SC','Microsoft YaHei',Arial,sans-serif">
+    <text x="92" y="108" fill="#74c3c3" font-size="21" letter-spacing="6">BIG TECH · CAREER CAPITAL · CASH FLOW</text>
+    <text x="90" y="224" fill="#f4f1e8" font-size="78" font-weight="700">大厂 Title</text>
+    <text x="90" y="312" fill="#f4f1e8" font-size="78" font-weight="700">不是现金流</text>
+    <text x="94" y="389" fill="#efb667" font-size="34">职业收益、期权兑现与风险调整</text>
+    <line x1="96" y1="451" x2="710" y2="451" stroke="#74c3c3" stroke-opacity="0.35"/>
+    <text x="96" y="520" fill="#d9e7e5" font-size="23">名义总包要拆成税后现金、已归属权益与可出售价值</text>
+    <text x="96" y="566" fill="#d9e7e5" font-size="23">履历信号会衰减，健康、时间和选择权也是成本</text>
+    <text x="96" y="704" fill="#77c4c1" font-size="20" letter-spacing="3">VESTING · TAX · LIQUIDITY · OPTIONALITY</text>
+
+    <g transform="translate(770 146)">
+      <rect x="0" y="0" width="728" height="550" rx="30" fill="#07131e" opacity="0.82" stroke="#70b5b8" stroke-opacity="0.25"/>
+      <text x="48" y="54" fill="#78c2c1" font-size="18" letter-spacing="3">NOMINAL PACKAGE → REAL VALUE</text>
+      <g transform="translate(52 92)">
+        <line x1="0" y1="344" x2="620" y2="344" stroke="#6d989e" stroke-opacity="0.45"/>
+        <rect x="24" y="174" width="76" height="170" rx="12" fill="url(#bar)"/>
+        <rect x="146" y="222" width="76" height="122" rx="12" fill="#4aafaa"/>
+        <rect x="268" y="258" width="76" height="86" rx="12" fill="#e4ad59"/>
+        <rect x="390" y="293" width="76" height="51" rx="12" fill="#d9785c"/>
+        <rect x="512" y="316" width="76" height="28" rx="12" fill="#8ba3a6"/>
+        <text x="34" y="404" fill="#c9dddd" font-size="17">nominal</text>
+        <text x="151" y="404" fill="#c9dddd" font-size="17">cash</text>
+        <text x="268" y="404" fill="#c9dddd" font-size="17">vested</text>
+        <text x="392" y="404" fill="#c9dddd" font-size="17">after tax</text>
+        <text x="512" y="404" fill="#c9dddd" font-size="17">savings</text>
+        <path d="M64 156C176 196 278 241 430 292C494 314 552 327 618 334" fill="none" stroke="#e8785c" stroke-width="5" stroke-linecap="round" filter="url(#glow)"/>
+        <text x="428" y="271" fill="#ffc3b4" font-size="16">every step costs risk or time</text>
+      </g>
+      <g transform="translate(52 486)">
+        <text x="0" y="0" fill="#e9b35f" font-size="28" font-family="Arial,sans-serif">V = cash + vested equity − tax − living − risk</text>
+      </g>
+    </g>
+  </g>
+</svg>
