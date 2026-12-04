@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="840" viewBox="0 0 1600 840">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f1e8"/>
+      <stop offset="1" stop-color="#e6d9c9"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#3d2a22" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="840" fill="url(#bg)"/>
+  <circle cx="1440" cy="100" r="270" fill="#b65c43" opacity="0.08"/>
+  <circle cx="90" cy="820" r="260" fill="#2d7776" opacity="0.07"/>
+
+  <g font-family="'Noto Serif SC','Microsoft YaHei',serif">
+    <text x="92" y="108" fill="#a9573f" font-size="21" letter-spacing="6" font-family="Arial,sans-serif">EXPERTISE · QUESTIONS · EPISTEMIC RESPECT</text>
+    <text x="88" y="222" fill="#153b43" font-size="76" font-weight="700">被说“这很简单”之后</text>
+    <text x="92" y="304" fill="#a9573f" font-size="37">知识诅咒、提问权力与可验证的尊重</text>
+    <line x1="94" y1="368" x2="1510" y2="368" stroke="#173f47" stroke-opacity="0.22"/>
+
+    <g transform="translate(94 430)" filter="url(#shadow)">
+      <rect x="0" y="0" width="650" height="230" rx="28" fill="#fffaf3" stroke="#173f47" stroke-opacity="0.12"/>
+      <text x="42" y="62" fill="#9f563f" font-size="20" letter-spacing="2" font-family="Arial,sans-serif">NOVICE QUESTION</text>
+      <text x="42" y="126" fill="#183b42" font-size="33">“这里为什么要这样做？”</text>
+      <text x="42" y="184" fill="#5b7072" font-size="22">缺少背景，但表达真实障碍</text>
+    </g>
+
+    <g transform="translate(856 430)" filter="url(#shadow)">
+      <rect x="0" y="0" width="650" height="230" rx="28" fill="#183d44" stroke="#9bc1bd" stroke-opacity="0.25"/>
+      <text x="42" y="62" fill="#f0b96e" font-size="20" letter-spacing="2" font-family="Arial,sans-serif">EXPERT SIDE</text>
+      <text x="42" y="126" fill="#f3f1e9" font-size="33">先定位缺口，再决定解释深度</text>
+      <text x="42" y="184" fill="#a9c6c5" font-size="22">答案可以简短，轻蔑不是必要成本</text>
+    </g>
+
+    <g stroke="#aa5a42" stroke-width="3" stroke-dasharray="8 10">
+      <path d="M744 545H856"/>
+      <path d="M856 320C782 272 706 272 640 320"/>
+    </g>
+    <path d="M854 535L868 545L854 555Z" fill="#aa5a42"/>
+
+    <text x="96" y="742" fill="#315d62" font-size="23">“会做”让步骤自动化，也让专家难以重建初学者的状态。</text>
+    <text x="95" y="785" fill="#9b563f" font-size="19" letter-spacing="3" font-family="Arial,sans-serif">ANSWER THE QUESTION · NOT THE PERSON</text>
+  </g>
+</svg>
