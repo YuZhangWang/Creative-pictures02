@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="840" viewBox="0 0 1600 840">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#091521"/>
+      <stop offset="0.55" stop-color="#102c3d"/>
+      <stop offset="1" stop-color="#193f48"/>
+    </linearGradient>
+    <linearGradient id="track" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#63c7c2"/>
+      <stop offset="0.6" stop-color="#eab45e"/>
+      <stop offset="1" stop-color="#ef785f"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1600" height="840" fill="url(#bg)"/>
+  <g stroke="#8bbfc4" stroke-opacity="0.08">
+    <path d="M0 140H1600M0 280H1600M0 420H1600M0 560H1600M0 700H1600"/>
+    <path d="M160 0V840M320 0V840M480 0V840M640 0V840M800 0V840M960 0V840M1120 0V840M1280 0V840M1440 0V840"/>
+  </g>
+
+  <g font-family="'Noto Sans SC','Microsoft YaHei',Arial,sans-serif">
+    <text x="92" y="110" fill="#70c8c4" font-size="21" letter-spacing="6">DISTRIBUTED SGD · WALL-CLOCK OBJECTIVE</text>
+    <text x="90" y="226" fill="#f4f2e9" font-size="74" font-weight="700">每轮更快</text>
+    <text x="90" y="314" fill="#f4f2e9" font-size="74" font-weight="700">不等于收敛更快</text>
+    <text x="94" y="391" fill="#f0bd68" font-size="34">同步、异步 SGD 的时间到目标分析</text>
+    <line x1="96" y1="451" x2="684" y2="451" stroke="#6eb6b8" stroke-opacity="0.36"/>
+    <text x="96" y="520" fill="#d7e6e6" font-size="24">梯度吞吐量、更新延迟与统计进度不是同一件事</text>
+    <text x="96" y="566" fill="#d7e6e6" font-size="24">客观指标是最短时间内达到给定误差，而非单轮时长</text>
+    <text x="96" y="704" fill="#72c4c1" font-size="20" letter-spacing="3">TIME-TO-LOSS · TAIL · STALENESS</text>
+
+    <g transform="translate(770 146)">
+      <rect x="0" y="0" width="728" height="550" rx="30" fill="#08121d" opacity="0.8" stroke="#82bcc0" stroke-opacity="0.25"/>
+      <text x="50" y="54" fill="#7ec4c2" font-size="18" letter-spacing="3">WORKER LATENCY</text>
+      <g transform="translate(50 96)">
+        <rect x="0" y="0" width="628" height="126" rx="18" fill="#102534" stroke="#6e9da3" stroke-opacity="0.45"/>
+        <line x1="40" y1="34" x2="590" y2="34" stroke="#4d7981" stroke-width="3"/>
+        <line x1="40" y1="63" x2="486" y2="63" stroke="#4d7981" stroke-width="3"/>
+        <line x1="40" y1="92" x2="618" y2="92" stroke="#ef785f" stroke-width="5" filter="url(#glow)"/>
+        <text x="20" y="39" fill="#b6d0d2" font-size="14">w1</text>
+        <text x="20" y="68" fill="#b6d0d2" font-size="14">w2</text>
+        <text x="20" y="97" fill="#b6d0d2" font-size="14">w3</text>
+        <line x1="592" y1="18" x2="592" y2="108" stroke="#ef785f" stroke-width="2" stroke-dasharray="5 6"/>
+        <text x="532" y="124" fill="#ffad9a" font-size="15">straggler</text>
+      </g>
+
+      <g transform="translate(50 278)">
+        <text x="0" y="0" fill="#e9f0ed" font-size="21">Loss at equal wall-clock</text>
+        <path d="M0 166H628" stroke="#729ea5" stroke-opacity="0.45"/>
+        <path d="M0 166V28" stroke="#729ea5" stroke-opacity="0.45"/>
+        <path d="M20 46C120 106 210 140 322 151C420 160 515 164 604 165" fill="none" stroke="#63c7c2" stroke-width="6" stroke-linecap="round"/>
+        <path d="M20 66C112 88 185 101 264 111C354 123 460 128 604 131" fill="none" stroke="#eab45e" stroke-width="6" stroke-linecap="round"/>
+        <path d="M330 166V111" stroke="#ef785f" stroke-width="2" stroke-dasharray="5 7"/>
+        <circle cx="330" cy="111" r="9" fill="#ef785f"/>
+        <text x="345" y="104" fill="#ffbcae" font-size="17">target ε</text>
+        <text x="24" y="210" fill="#68c4c0" font-size="17">sync</text>
+        <text x="102" y="210" fill="#eab45e" font-size="17">async</text>
+        <text x="500" y="210" fill="#8dafb3" font-size="17">wall-clock →</text>
+      </g>
+    </g>
+  </g>
+</svg>
