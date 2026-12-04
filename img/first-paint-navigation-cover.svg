@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="840" viewBox="0 0 1600 840">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="0.55" stop-color="#111c33"/>
+      <stop offset="1" stop-color="#08111f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#49b1f5"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="warm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fb923c"/>
+      <stop offset="1" stop-color="#f43f5e"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="22" stdDeviation="28" flood-color="#000" flood-opacity="0.42"/>
+    </filter>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#8aa4c8" stroke-opacity="0.08"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="840" fill="url(#bg)"/>
+  <rect width="1600" height="840" fill="url(#grid)"/>
+  <circle cx="1480" cy="80" r="290" fill="#49b1f5" opacity="0.10"/>
+  <circle cx="40" cy="800" r="330" fill="#8b5cf6" opacity="0.12"/>
+
+  <g font-family="Microsoft YaHei, Noto Sans SC, sans-serif">
+    <text x="104" y="132" fill="#8fa6c5" font-size="24" letter-spacing="7">Y U Z H A N G . W A N G</text>
+    <text x="104" y="232" fill="#f8fafc" font-size="68" font-weight="700">首帧稳定与导航流畅性</text>
+    <text x="104" y="302" fill="#b9c8dc" font-size="30">从无样式闪烁到可验证的渲染链治理</text>
+
+    <g transform="translate(104 380)" filter="url(#shadow)">
+      <rect width="1040" height="356" rx="26" fill="#f8fbff"/>
+      <rect width="1040" height="58" rx="26" fill="#e9f1fb"/>
+      <rect y="32" width="1040" height="26" fill="#e9f1fb"/>
+      <circle cx="30" cy="29" r="7" fill="#f87171"/>
+      <circle cx="54" cy="29" r="7" fill="#fbbf24"/>
+      <circle cx="78" cy="29" r="7" fill="#34d399"/>
+      <rect x="118" y="16" width="310" height="26" rx="13" fill="#ffffff" opacity="0.9"/>
+      <text x="136" y="35" fill="#64748b" font-size="15">yuzhang.wang</text>
+
+      <rect x="28" y="88" width="210" height="238" rx="16" fill="#eef4fb"/>
+      <circle cx="133" cy="151" r="43" fill="#d9e8f8"/>
+      <rect x="57" y="210" width="152" height="13" rx="6.5" fill="#99b5d2"/>
+      <rect x="76" y="238" width="114" height="10" rx="5" fill="#c1d3e6"/>
+      <rect x="57" y="276" width="152" height="24" rx="12" fill="url(#accent)" opacity="0.88"/>
+
+      <rect x="264" y="88" width="748" height="238" rx="16" fill="#ffffff" stroke="#dbe8f5"/>
+      <rect x="300" y="132" width="410" height="20" rx="10" fill="#223a57"/>
+      <rect x="300" y="168" width="650" height="10" rx="5" fill="#b7c8da"/>
+      <rect x="300" y="192" width="580" height="10" rx="5" fill="#d0dce8"/>
+      <rect x="300" y="230" width="660" height="8" rx="4" fill="#d9e4ef"/>
+      <rect x="300" y="252" width="612" height="8" rx="4" fill="#d9e4ef"/>
+      <rect x="300" y="290" width="252" height="16" rx="8" fill="url(#warm)" opacity="0.76"/>
+
+      <g transform="translate(28 58)">
+        <circle cx="0" cy="0" r="7" fill="#49b1f5"/>
+        <path d="M7 0H150" stroke="#49b1f5" stroke-width="4"/>
+      </g>
+    </g>
+
+    <g transform="translate(1180 380)">
+      <text x="0" y="24" fill="#7f97b5" font-size="20" letter-spacing="4">TIMELINE</text>
+      <g transform="translate(16 82)">
+        <circle cx="0" cy="0" r="18" fill="#49b1f5"/>
+        <path d="M0 18V100" stroke="#315477" stroke-width="4"/>
+        <circle cx="0" cy="118" r="18" fill="#8b5cf6"/>
+        <path d="M0 136V218" stroke="#315477" stroke-width="4"/>
+        <circle cx="0" cy="236" r="18" fill="#fb923c"/>
+      </g>
+      <g fill="#d9e6f5" font-size="23">
+        <text x="54" y="86">CSS 就绪</text>
+        <text x="54" y="210">布局稳定</text>
+        <text x="54" y="328">无刷新过渡</text>
+      </g>
+      <g fill="#88a0bd" font-size="17">
+        <text x="54" y="116">DOM + stylesheet</text>
+        <text x="54" y="240">fonts + images + frames</text>
+        <text x="54" y="358">PJAX + instant.page</text>
+      </g>
+    </g>
+
+    <rect x="104" y="770" width="470" height="2" fill="url(#accent)" opacity="0.8"/>
+    <text x="104" y="808" fill="#7f97b5" font-size="18">视觉参数保持不变 · 仅治理资源加载与导航时序</text>
+  </g>
+</svg>
