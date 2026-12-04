@@ -32,7 +32,7 @@
       <text x="42" y="184" fill="#a9c6c5" font-size="22">答案可以简短，轻蔑不是必要成本</text>
     </g>
 
-    <g stroke="#aa5a42" stroke-width="3" stroke-dasharray="8 10">
+    <g fill="none" stroke="#aa5a42" stroke-width="3" stroke-dasharray="8 10">
       <path d="M744 545H856"/>
       <path d="M856 320C782 272 706 272 640 320"/>
     </g>
