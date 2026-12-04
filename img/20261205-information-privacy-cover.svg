@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="840" viewBox="0 0 1600 840">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f5efe5"/>
+      <stop offset="0.6" stop-color="#eee5d8"/>
+      <stop offset="1" stop-color="#e3d8ca"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.55" cy="0.45" r="0.55">
+      <stop offset="0" stop-color="#4b8c8c" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#4b8c8c" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shade" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#253c3d" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="840" fill="url(#bg)"/>
+  <rect width="1600" height="840" fill="url(#halo)"/>
+  <circle cx="1420" cy="90" r="270" fill="#c76549" opacity="0.075"/>
+  <circle cx="120" cy="780" r="250" fill="#357c7d" opacity="0.07"/>
+
+  <g font-family="'Noto Serif SC','Microsoft YaHei',serif">
+    <text x="90" y="110" fill="#ab583f" font-size="21" letter-spacing="6" font-family="Arial,sans-serif">PRIVACY · INFORMATION · ADVERSARY</text>
+    <text x="88" y="222" fill="#153c43" font-size="72" font-weight="700">数据没上传</text>
+    <text x="88" y="308" fill="#153c43" font-size="72" font-weight="700">不等于信息没泄露</text>
+    <text x="92" y="386" fill="#9e523d" font-size="34">从条件互信息到差分隐私的威胁模型</text>
+    <line x1="94" y1="449" x2="710" y2="449" stroke="#173c43" stroke-opacity="0.22"/>
+    <text x="94" y="520" fill="#385f63" font-size="24">先问秘密是什么，再问攻击者看到了什么</text>
+    <text x="94" y="566" fill="#385f63" font-size="24">平均泄露、最坏情形保证与攻击成功率不能互换</text>
+    <text x="94" y="704" fill="#9e523d" font-size="20" letter-spacing="3" font-family="Arial,sans-serif">SECRET · OUTPUT · SIDE INFORMATION · PRIOR</text>
+
+    <g transform="translate(784 146)" filter="url(#shade)">
+      <rect x="0" y="0" width="710" height="550" rx="30" fill="#fffaf3" stroke="#173c43" stroke-opacity="0.15"/>
+      <text x="48" y="56" fill="#ab583f" font-size="19" letter-spacing="3" font-family="Arial,sans-serif">OBSERVATION CHANNEL</text>
+
+      <g transform="translate(54 104)">
+        <circle cx="72" cy="92" r="70" fill="#e3ece9" stroke="#377577"/>
+        <text x="51" y="86" fill="#244b50" font-size="34" font-weight="700">S</text>
+        <text x="42" y="113" fill="#577174" font-size="17">secret</text>
+
+        <path d="M144 92H326" stroke="#477e80" stroke-width="4" stroke-dasharray="11 10"/>
+        <g fill="#b7684d">
+          <circle cx="190" cy="70" r="6"/>
+          <circle cx="229" cy="112" r="10"/>
+          <circle cx="272" cy="65" r="8"/>
+          <circle cx="304" cy="104" r="5"/>
+        </g>
+
+        <rect x="326" y="0" width="218" height="184" rx="24" fill="#173c43"/>
+        <text x="363" y="58" fill="#dce9e5" font-size="22">mechanism</text>
+        <text x="390" y="106" fill="#f0be79" font-size="42" font-family="Arial,sans-serif">P(Z|X)</text>
+        <text x="370" y="147" fill="#8ab5b2" font-size="17">noise · clipping · sampling</text>
+
+        <path d="M544 92H592" stroke="#477e80" stroke-width="4"/>
+        <path d="M580 80L600 92L580 104Z" fill="#477e80"/>
+        <circle cx="664" cy="92" r="56" fill="#eadfcf" stroke="#b7684d"/>
+        <text x="649" y="86" fill="#5d3e34" font-size="34" font-weight="700">Z</text>
+        <text x="630" y="113" fill="#80665d" font-size="17">output</text>
+
+        <rect x="74" y="232" width="540" height="116" rx="20" fill="#eef1ea" stroke="#5a8b89" stroke-opacity="0.55"/>
+        <text x="102" y="274" fill="#2b5b60" font-size="22">leakage = how much the posterior changed</text>
+        <text x="170" y="318" fill="#8b533d" font-size="27" font-family="Arial,sans-serif">I(S; Z | A) = H(S | A) − H(S | Z,A)</text>
+
+        <g transform="translate(78 384)">
+          <rect x="0" y="0" width="240" height="68" rx="14" fill="#173c43"/>
+          <text x="28" y="41" fill="#edf3ef" font-size="22">average leakage</text>
+          <rect x="272" y="0" width="240" height="68" rx="14" fill="#9e523d"/>
+          <text x="299" y="41" fill="#fff5ec" font-size="22">worst-case DP</text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
