@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="840" viewBox="0 0 1600 840">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101b2d"/>
+      <stop offset="0.55" stop-color="#172c3c"/>
+      <stop offset="1" stop-color="#183f45"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#8ed2cf" stroke-opacity="0.09"/>
+    </pattern>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="840" fill="url(#bg)"/>
+  <rect width="1600" height="840" fill="url(#grid)"/>
+  <circle cx="1460" cy="120" r="280" fill="#4fb6ad" opacity="0.08"/>
+  <circle cx="210" cy="780" r="250" fill="#ffb354" opacity="0.05"/>
+
+  <g font-family="'Noto Sans SC','Microsoft YaHei',Arial,sans-serif">
+    <text x="90" y="110" fill="#7fc7c4" font-size="21" letter-spacing="6">HIVE · SPARK · COST MODEL</text>
+    <text x="88" y="226" fill="#f3f2eb" font-size="76" font-weight="700">Hive 与 Spark</text>
+    <text x="88" y="314" fill="#f3f2eb" font-size="76" font-weight="700">不是背答案</text>
+    <text x="92" y="389" fill="#f2b865" font-size="34">从执行计划到数据倾斜的成本模型</text>
+    <line x1="94" y1="451" x2="690" y2="451" stroke="#8acac6" stroke-opacity="0.36"/>
+    <text x="94" y="516" fill="#d9e8e6" font-size="24">分区是目录剪枝，分桶是哈希决定的分片文件</text>
+    <text x="94" y="562" fill="#d9e8e6" font-size="24">Stage 由宽依赖切分，性能由扫描、Shuffle 与尾部决定</text>
+    <text x="94" y="704" fill="#74bbb8" font-size="20" letter-spacing="3">OPTIMIZE BY INVARIANTS, NOT SLOGANS</text>
+
+    <g transform="translate(772 150)">
+      <rect x="0" y="0" width="724" height="548" rx="28" fill="#0b1422" opacity="0.82" stroke="#87c9c5" stroke-opacity="0.24"/>
+      <g transform="translate(52 62)">
+        <rect x="0" y="0" width="128" height="72" rx="14" fill="#204656" stroke="#8ed2cf"/>
+        <text x="25" y="44" fill="#e8f1ef" font-size="22">TABLE</text>
+        <path d="M128 36H190" stroke="#f2b865" stroke-width="3"/>
+        <rect x="190" y="0" width="128" height="72" rx="14" fill="#204656" stroke="#8ed2cf"/>
+        <text x="216" y="44" fill="#e8f1ef" font-size="22">SCAN</text>
+        <path d="M318 36H380" stroke="#f2b865" stroke-width="3"/>
+        <rect x="380" y="0" width="128" height="72" rx="14" fill="#614a32" stroke="#f2b865"/>
+        <text x="404" y="44" fill="#fff0d7" font-size="22">SHUFFLE</text>
+        <path d="M508 36H570" stroke="#f2b865" stroke-width="3"/>
+        <rect x="570" y="0" width="102" height="72" rx="14" fill="#204656" stroke="#8ed2cf"/>
+        <text x="596" y="44" fill="#e8f1ef" font-size="22">JOIN</text>
+      </g>
+
+      <g transform="translate(54 202)">
+        <text x="0" y="0" fill="#7fc7c4" font-size="18" letter-spacing="3">STAGE BOUNDARY</text>
+        <path d="M0 34H612" stroke="#7fc7c4" stroke-opacity="0.2" stroke-dasharray="8 9"/>
+        <rect x="0" y="66" width="160" height="80" rx="16" fill="#163a47" stroke="#6aa9ad"/>
+        <rect x="190" y="66" width="160" height="80" rx="16" fill="#163a47" stroke="#6aa9ad"/>
+        <rect x="380" y="66" width="160" height="80" rx="16" fill="#3b4652" stroke="#99a8ad"/>
+        <text x="23" y="101" fill="#dce9e8" font-size="18">task 01</text>
+        <text x="34" y="127" fill="#8cb9bc" font-size="16">2.1 GB</text>
+        <text x="213" y="101" fill="#dce9e8" font-size="18">task 02</text>
+        <text x="224" y="127" fill="#8cb9bc" font-size="16">2.3 GB</text>
+        <text x="403" y="101" fill="#ffd79d" font-size="18">task 03</text>
+        <text x="414" y="127" fill="#ffb354" font-size="16">18.7 GB</text>
+        <path d="M0 194C112 178 197 186 284 190C371 194 458 176 540 126" fill="none" stroke="#f2b865" stroke-width="6" stroke-linecap="round"/>
+        <path d="M0 230C132 220 214 218 300 214C370 211 434 204 540 178" fill="none" stroke="#6fa9ad" stroke-width="2.5" stroke-dasharray="7 9"/>
+        <text x="0" y="275" fill="#d5e4e3" font-size="19">p50: 1.8 s</text>
+        <text x="187" y="275" fill="#d5e4e3" font-size="19">p95: 7.4 s</text>
+        <text x="405" y="275" fill="#ffcf8c" font-size="19">tail task → wall-clock</text>
+      </g>
+    </g>
+  </g>
+</svg>
