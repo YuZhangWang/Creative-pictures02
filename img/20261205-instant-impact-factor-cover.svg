@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="840" viewBox="0 0 1600 840">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071421"/>
+      <stop offset="0.58" stop-color="#0d2638"/>
+      <stop offset="1" stop-color="#152f3d"/>
+    </linearGradient>
+    <linearGradient id="band" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f4b85e" stop-opacity="0.05"/>
+      <stop offset="0.55" stop-color="#f4b85e" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#f4b85e" stop-opacity="0.46"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#8bb7c4" stroke-opacity="0.11" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="840" fill="url(#bg)"/>
+  <rect width="1600" height="840" fill="url(#grid)"/>
+  <circle cx="1422" cy="105" r="245" fill="#deab61" opacity="0.06"/>
+  <circle cx="1380" cy="740" r="310" fill="#56a6a6" opacity="0.055"/>
+
+  <g font-family="'Noto Sans SC','Microsoft YaHei',Arial,sans-serif">
+    <text x="94" y="118" fill="#8ac5c7" font-size="23" letter-spacing="6">JOURNAL METRICS · METHOD NOTE</text>
+    <text x="94" y="226" fill="#f7f1e8" font-size="72" font-weight="700">即时影响因子</text>
+    <text x="94" y="316" fill="#f7f1e8" font-size="72" font-weight="700">不是“明年 IF”</text>
+    <text x="98" y="391" fill="#e5c387" font-size="34">从实时比例到可校准的期刊引用预测</text>
+
+    <line x1="98" y1="452" x2="687" y2="452" stroke="#77aab4" stroke-opacity="0.45"/>
+    <text x="98" y="516" fill="#d9e3e5" font-size="25">分子 · 分母 · 截止时间 · 数据快照</text>
+    <text x="98" y="562" fill="#d9e3e5" font-size="25">回测 · 区间 · 可复现证据链</text>
+    <text x="98" y="704" fill="#7fb9bc" font-size="21" letter-spacing="3">OBSERVATION IS NOT FORECAST</text>
+
+    <g transform="translate(765 178)">
+      <rect x="0" y="0" width="724" height="510" rx="30" fill="#07131e" opacity="0.78" stroke="#8db8c0" stroke-opacity="0.25"/>
+      <g stroke="#8db8c0" stroke-opacity="0.12">
+        <path d="M72 82H664M72 166H664M72 250H664M72 334H664M72 418H664"/>
+        <path d="M72 82V418M190 82V418M308 82V418M426 82V418M544 82V418M664 82V418"/>
+      </g>
+      <path d="M72 418H664" stroke="#b9d1d5" stroke-opacity="0.48"/>
+      <path d="M72 418V82" stroke="#b9d1d5" stroke-opacity="0.48"/>
+      <path d="M310 352C386 345 438 319 495 272C548 228 605 177 664 134L664 247C602 279 548 321 492 354C436 388 382 407 310 411Z" fill="url(#band)"/>
+      <path d="M72 412C128 407 183 397 236 382C286 368 330 350 371 329C417 305 456 275 500 241C550 202 610 155 664 112" fill="none" stroke="#f0b55d" stroke-width="7" stroke-linecap="round" filter="url(#glow)"/>
+      <path d="M310 352C386 345 438 319 495 272C548 228 605 177 664 134" fill="none" stroke="#f6dfb5" stroke-width="2.5" stroke-dasharray="10 12"/>
+      <g fill="#f4efe5">
+        <circle cx="84" cy="409" r="7"/>
+        <circle cx="162" cy="401" r="7"/>
+        <circle cx="242" cy="379" r="7"/>
+        <circle cx="310" cy="352" r="8"/>
+      </g>
+      <text x="74" y="60" fill="#91b9bf" font-size="18" letter-spacing="3">CITATIONS ACCRUED</text>
+      <text x="72" y="466" fill="#91b9bf" font-size="17">JAN</text>
+      <text x="305" y="466" fill="#91b9bf" font-size="17">JUL</text>
+      <text x="625" y="466" fill="#91b9bf" font-size="17">DEC</text>
+      <text x="508" y="278" fill="#f0b55d" font-size="20" font-weight="700">FORECAST</text>
+      <text x="176" y="340" fill="#dce8e9" font-size="18">OBSERVED</text>
+    </g>
+  </g>
+</svg>
