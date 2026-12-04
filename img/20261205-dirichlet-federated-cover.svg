@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="840" viewBox="0 0 1600 840">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f3e9"/>
+      <stop offset="1" stop-color="#ece1cf"/>
+    </linearGradient>
+    <linearGradient id="simplex" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e3a14b" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#d95e43" stop-opacity="0.15"/>
+    </linearGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="15" flood-color="#583727" flood-opacity="0.17"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="840" fill="url(#bg)"/>
+  <circle cx="1420" cy="120" r="260" fill="#d95e43" opacity="0.07"/>
+  <circle cx="130" cy="760" r="250" fill="#2e6c6d" opacity="0.07"/>
+
+  <g font-family="'Noto Serif SC','Microsoft YaHei',serif">
+    <text x="90" y="110" fill="#b55738" font-size="21" letter-spacing="6" font-family="Arial,sans-serif">FEDERATED LEARNING · DATA PARTITION</text>
+    <text x="88" y="224" fill="#173c43" font-size="76" font-weight="700">Dirichlet 不是</text>
+    <text x="88" y="312" fill="#173c43" font-size="76" font-weight="700">一个小 α</text>
+    <text x="92" y="389" fill="#a6543a" font-size="34">联邦划分：方向、浓度与样本约束</text>
+    <line x1="94" y1="451" x2="706" y2="451" stroke="#173c43" stroke-opacity="0.22"/>
+
+    <text x="94" y="521" fill="#335c62" font-size="24">抽到的是一串比例，不是客户端编号</text>
+    <text x="94" y="568" fill="#335c62" font-size="24">按客户端分与按类别分，是两种不同的耦合方式</text>
+    <text x="94" y="704" fill="#a6543a" font-size="20" letter-spacing="3" font-family="Arial,sans-serif">PROPORTION FIRST · ALLOCATION SECOND</text>
+
+    <g transform="translate(790 146)" filter="url(#shadow)">
+      <rect x="0" y="0" width="700" height="550" rx="30" fill="#fffaf2" stroke="#173c43" stroke-opacity="0.14"/>
+      <text x="48" y="58" fill="#b55738" font-size="19" letter-spacing="3" font-family="Arial,sans-serif">SIMPLEX OF LABEL PROPORTIONS</text>
+
+      <path d="M350 100L566 456H134Z" fill="url(#simplex)" stroke="#264f57" stroke-width="3"/>
+      <g fill="#173c43" opacity="0.28">
+        <circle cx="350" cy="245" r="5"/>
+        <circle cx="310" cy="292" r="5"/>
+        <circle cx="392" cy="278" r="5"/>
+        <circle cx="260" cy="350" r="5"/>
+        <circle cx="425" cy="340" r="5"/>
+        <circle cx="205" cy="408" r="5"/>
+        <circle cx="490" cy="400" r="5"/>
+        <circle cx="350" cy="372" r="5"/>
+      </g>
+      <g fill="#d95e43">
+        <circle cx="350" cy="102" r="9"/>
+        <circle cx="183" cy="382" r="9"/>
+        <circle cx="512" cy="356" r="9"/>
+        <circle cx="300" cy="307" r="9"/>
+      </g>
+      <g stroke="#d95e43" stroke-width="2" stroke-dasharray="5 7" opacity="0.7">
+        <path d="M350 102L350 245L300 307L183 382"/>
+        <path d="M512 356L425 340L300 307"/>
+      </g>
+
+      <text x="324" y="78" fill="#264f57" font-size="20">class A</text>
+      <text x="92" y="430" fill="#264f57" font-size="20">class B</text>
+      <text x="528" y="430" fill="#264f57" font-size="20">class C</text>
+      <text x="422" y="240" fill="#244b52" font-size="21" font-weight="700">low α</text>
+      <text x="410" y="266" fill="#5e7475" font-size="17">near edges</text>
+      <text x="314" y="326" fill="#244b52" font-size="21" font-weight="700">high α</text>
+      <text x="302" y="352" fill="#5e7475" font-size="17">near center</text>
+
+      <g transform="translate(60 458)">
+        <circle cx="12" cy="12" r="8" fill="#d95e43"/>
+        <text x="32" y="19" fill="#355a60" font-size="19">one draw = one proportion vector</text>
+      </g>
+    </g>
+  </g>
+</svg>
