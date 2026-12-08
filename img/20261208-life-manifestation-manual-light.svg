@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="840" viewBox="0 0 1600 840" role="img" aria-label="人生显化操作手册明亮封面">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffdf8"/>
+      <stop offset="0.52" stop-color="#fff8ea"/>
+      <stop offset="1" stop-color="#effaf7"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fff6c8"/>
+      <stop offset="0.58" stop-color="#ffecac"/>
+      <stop offset="1" stop-color="#ffd98c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#73c8b1"/>
+      <stop offset="1" stop-color="#329b8e"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="840" fill="url(#bg)"/>
+  <circle cx="1228" cy="386" r="360" fill="#dff5ef" opacity="0.82"/>
+  <circle cx="1228" cy="386" r="250" fill="url(#sun)" opacity="0.9"/>
+  <circle cx="1360" cy="146" r="140" fill="#e8f6ff" opacity="0.72"/>
+  <circle cx="1110" cy="730" r="180" fill="#ffe9d2" opacity="0.48"/>
+
+  <g opacity="0.34" fill="none" stroke="#63b4a7" stroke-width="1.4">
+    <circle cx="1228" cy="386" r="216"/>
+    <circle cx="1228" cy="386" r="172"/>
+    <circle cx="1228" cy="386" r="126"/>
+    <path d="M1012 386H1444M1228 170V602"/>
+    <path d="M1075 233L1381 539M1381 233L1075 539"/>
+  </g>
+
+  <g transform="translate(1228 386)" fill="none" stroke="url(#leaf)">
+    <circle r="92" fill="#ffffff" fill-opacity="0.86" stroke-width="4"/>
+    <path d="M0-54A54 54 0 0 1 47 27L0 0Z" fill="#54b7a6" stroke="none" opacity="0.92"/>
+    <circle r="8" fill="#f2a867" stroke="none"/>
+    <g stroke-width="3" stroke-linecap="round">
+      <path d="M0-216V-108"/>
+      <path d="M0 108V216"/>
+      <path d="M-216 0H-108"/>
+      <path d="M108 0H216"/>
+      <path d="M-154-154L-78-78"/>
+      <path d="M78-78L154-154"/>
+      <path d="M-154 154L-78 78"/>
+      <path d="M78 78L154 154"/>
+    </g>
+    <g fill="#f2a867" stroke="none">
+      <circle cx="0" cy="-216" r="8"/>
+      <circle cx="0" cy="216" r="8"/>
+      <circle cx="-216" cy="0" r="8"/>
+      <circle cx="216" cy="0" r="8"/>
+    </g>
+  </g>
+
+  <g font-family="'STSong','Songti SC','Noto Serif CJK SC',serif">
+    <text x="112" y="140" font-size="24" letter-spacing="10" fill="#2e9b8f">HOW TO BE FLOURISH</text>
+    <text x="108" y="300" font-size="88" font-weight="700" letter-spacing="8" fill="#214c50">人生显化</text>
+    <text x="108" y="410" font-size="88" font-weight="700" letter-spacing="8" fill="#214c50">操作手册</text>
+    <rect x="112" y="452" width="610" height="9" rx="4.5" fill="#f2a867"/>
+    <text x="112" y="520" font-size="31" letter-spacing="3" fill="#4c716f">从愿望到行动，从行动到证据</text>
+    <text x="112" y="573" font-size="31" letter-spacing="3" fill="#4c716f">从证据到选择，从选择到自由</text>
+  </g>
+
+  <g transform="translate(112 653)">
+    <g font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="22" font-weight="600" fill="#315f5e">
+      <rect x="0" y="0" width="132" height="44" rx="22" fill="#ffffff" stroke="#a5dcd0"/>
+      <text x="66" y="30" text-anchor="middle">安全底线</text>
+      <rect x="150" y="0" width="132" height="44" rx="22" fill="#ffffff" stroke="#a5dcd0"/>
+      <text x="216" y="30" text-anchor="middle">证据分级</text>
+      <rect x="300" y="0" width="132" height="44" rx="22" fill="#ffffff" stroke="#a5dcd0"/>
+      <text x="366" y="30" text-anchor="middle">最小实验</text>
+      <rect x="450" y="0" width="132" height="44" rx="22" fill="#ffffff" stroke="#a5dcd0"/>
+      <text x="516" y="30" text-anchor="middle">持续复盘</text>
+    </g>
+  </g>
+
+  <g font-family="'IBM Plex Mono','Consolas',monospace" fill="#4f7c76">
+    <text x="112" y="760" font-size="19" letter-spacing="3">30 · 60 · 90 · 120 · 180 · 240 · 360</text>
+  </g>
+
+  <g opacity="0.55" fill="#6bbeb2">
+    <circle cx="119" cy="86" r="7"/>
+    <circle cx="149" cy="86" r="4"/>
+    <circle cx="168" cy="86" r="2.5"/>
+  </g>
+</svg>
