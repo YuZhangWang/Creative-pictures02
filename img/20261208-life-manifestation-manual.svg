@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="840" viewBox="0 0 1600 840" role="img" aria-label="人生显化操作手册封面">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f2e8"/>
+      <stop offset="0.55" stop-color="#eee5d6"/>
+      <stop offset="1" stop-color="#e5d8c4"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#17252a"/>
+      <stop offset="1" stop-color="#2f4a4a"/>
+    </linearGradient>
+    <filter id="grain" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="7" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="gray"/>
+      <feComponentTransfer in="gray" result="faded">
+        <feFuncA type="table" tableValues="0 0.045"/>
+      </feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="faded" mode="multiply"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="840" fill="url(#paper)"/>
+  <g opacity="0.2" stroke="#8e6d4a" stroke-width="1">
+    <path d="M0 105H1600M0 735H1600M120 0V840M1480 0V840"/>
+    <path d="M0 168H1600M0 672H1600M184 0V840M1416 0V840"/>
+  </g>
+
+  <g transform="translate(1110 410)" fill="none" stroke="#a36f48">
+    <circle r="246" stroke-width="1.2" opacity="0.35"/>
+    <circle r="206" stroke-width="1.5" opacity="0.5"/>
+    <circle r="162" stroke-width="1.8" opacity="0.65"/>
+    <circle r="112" stroke-width="2.2" opacity="0.8"/>
+    <circle r="57" stroke-width="2.6"/>
+    <g stroke-width="1.6" opacity="0.8">
+      <path d="M-246 0H246M0-246V246"/>
+      <path d="M-174-174L174 174M174-174L-174 174"/>
+    </g>
+    <g fill="#a36f48" stroke="none">
+      <circle cx="246" cy="0" r="7"/>
+      <circle cx="-246" cy="0" r="7"/>
+      <circle cx="0" cy="246" r="7"/>
+      <circle cx="0" cy="-246" r="7"/>
+      <circle cx="174" cy="174" r="6"/>
+      <circle cx="-174" cy="-174" r="6"/>
+      <circle cx="174" cy="-174" r="6"/>
+      <circle cx="-174" cy="174" r="6"/>
+    </g>
+    <path d="M0-57A57 57 0 0 1 50 27L0 0Z" fill="#a36f48" stroke="none" opacity="0.9"/>
+  </g>
+
+  <g font-family="'STSong','Songti SC','Noto Serif CJK SC',serif" fill="#17252a">
+    <text x="120" y="138" font-size="24" letter-spacing="10" fill="#8e5d39">HOW TO BE FLOURISH</text>
+    <text x="116" y="292" font-size="82" font-weight="700" letter-spacing="8">人生显化</text>
+    <text x="116" y="398" font-size="82" font-weight="700" letter-spacing="8">操作手册</text>
+    <path d="M120 438H747" stroke="#a36f48" stroke-width="4"/>
+    <text x="120" y="493" font-size="29" fill="#38514f" letter-spacing="4">从愿望到行动，从行动到证据</text>
+    <text x="120" y="544" font-size="29" fill="#38514f" letter-spacing="4">从证据到选择，从选择到自由</text>
+  </g>
+
+  <g font-family="'IBM Plex Mono','Consolas',monospace" fill="#5f705f">
+    <text x="120" y="656" font-size="20" letter-spacing="4">F · L · O · U · R · I · S · H</text>
+    <text x="120" y="696" font-size="19" letter-spacing="2">FACTS / LEGAL FLOOR / OPTIONS / UNCERTAINTY</text>
+    <text x="120" y="727" font-size="19" letter-spacing="2">RESOURCES / IDENTITY / SMALL TEST / HORIZON</text>
+  </g>
+
+  <g transform="translate(120 770)" fill="#17252a">
+    <rect width="68" height="4" fill="#a36f48"/>
+    <text x="88" y="7" font-family="'IBM Plex Mono','Consolas',monospace" font-size="18" letter-spacing="3">30 · 60 · 90 · 120 · 180 · 240 · 360</text>
+  </g>
+
+  <g opacity="0.16" fill="none" stroke="#17252a">
+    <path d="M824 86h650v668H824z"/>
+    <path d="M850 112h598v616H850z"/>
+    <path d="M889 157h520M889 187h410M889 217h470M889 619h520M889 649h360"/>
+  </g>
+  <rect width="1600" height="840" filter="url(#grain)" opacity="0.7"/>
+</svg>
